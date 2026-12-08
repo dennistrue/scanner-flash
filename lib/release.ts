@@ -18,9 +18,9 @@ export type ReleaseManifest = {
   payloads: Record<PayloadName, PayloadSpec>;
 };
 
-export const RELEASE_ID = "ep40-ff-scale-clear-20261208";
-export const APP_SHA = "a993479f2e41bf9f677241433cf5646f47300e7b1b7a5b3cbbcc21c6b7ae296a";
-const releaseBase = `${import.meta.env.BASE_URL}firmware/ep40/`;
+export const RELEASE_ID = "ep42-ff-display-factor-20261208";
+export const APP_SHA = "f4f3f1ccd52c89f2523483b163d9e1711f928376012abf65ae00d738b6328037";
+const releaseBase = `${import.meta.env.BASE_URL}firmware/ep42/`;
 
 export async function sha256(data: Uint8Array): Promise<string> {
   const buffer = new ArrayBuffer(data.byteLength);

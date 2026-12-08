@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "releaseId": "ep42-ff-display-factor-20261208",
+  "releaseLabel": "Scanner EP42",
+  "status": "release",
+  "espVisibleVersion": "5.2ep42",
+  "dsp": {
+    "version": 220,
+    "encrypted": true,
+    "sha256": "f3fd7759f952a69c31ec7f03cebe94dbf91c8053bc1a3b7ab0ebc1d979c84f95",
+    "crc": "0xa4d8d465"
+  },
+  "flash": {
+    "chip": "ESP32",
+    "flashSize": "16MB",
+    "flashMode": "dio",
+    "flashFrequency": "40m"
+  },
+  "payloads": {
+    "bootloader": {
+      "file": "bootloader.bin",
+      "size": 26448,
+      "sha256": "67c04cade4ceab3bffd484fbeeb119fc46e285e55461fa77626a031653812ae9",
+      "md5": "277264188096d974fa6791f03bcb1988"
+    },
+    "partitionTable": {
+      "file": "partition-table.bin",
+      "size": 3072,
+      "sha256": "fe3e8296a3d06e0680e6fc2d66bd3115dcef33c9b583d230518f8ee084a379a0",
+      "md5": "2fa4db4fccfb70fba3db5404ec4f2248"
+    },
+    "app": {
+      "file": "scanner_app.bin",
+      "size": 1800992,
+      "sha256": "f4f3f1ccd52c89f2523483b163d9e1711f928376012abf65ae00d738b6328037",
+      "md5": "7d6b8083391e3cf975b53e6195986f7f"
+    },
+    "otaData": {
+      "file": "ota_data_initial.bin",
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f",
+      "md5": "84d04c9d6cc8ef35bf825d51a5277699"
+    },
+    "storage": {
+      "file": "storage.bin",
+      "size": 6291456,
+      "sha256": "68087ea5d6bd694c1d5baef12a79eaab2bed049dea9bbbb9c57e2a474cfd68ae",
+      "md5": "70e8a12de64e9e74b53ee582abbb155c"
+    }
+  }
+}

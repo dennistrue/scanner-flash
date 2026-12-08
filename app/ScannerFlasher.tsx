@@ -612,8 +612,8 @@ export function ScannerFlasher({ advanced = false }: { advanced?: boolean }) {
         </header>
 
         <section className="internal-release-note" aria-label="About this update">
-          <strong>Fuse Finder keeps the expanded scale</strong>
-          <p>The scale grows with stronger signals and keeps its maximum when the signal drops. Press Clear to reset the scale to 100.</p>
+          <strong>Fuse Finder scale and peak</strong>
+          <p>Displayed strength uses a factor of 3.1. Clear resets the scale to 100 and keeps the peak marker.</p>
         </section>
 
         <div className={`status-panel status-${status.stage}`} role="status" aria-live="polite">
