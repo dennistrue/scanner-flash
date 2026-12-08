@@ -612,8 +612,8 @@ export function ScannerFlasher({ advanced = false }: { advanced?: boolean }) {
         </header>
 
         <section className="internal-release-note" aria-label="About this update">
-          <strong>Firmware version and Fuse Finder module status</strong>
-          <p>The firmware version appears beside the screen title. Fuse Finder mode displays a message if the hardware module is missing.</p>
+          <strong>Fuse Finder keeps the expanded scale</strong>
+          <p>The scale grows with stronger signals and keeps its maximum when the signal drops. Press Clear to reset the scale to 100.</p>
         </section>
 
         <div className={`status-panel status-${status.stage}`} role="status" aria-live="polite">
