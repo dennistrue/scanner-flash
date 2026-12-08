@@ -11,7 +11,7 @@ npm run build
 npm run dev
 ```
 
-The scanner-identification, reset and flash paths come from the public Simplewire updater delivered with Sites build 21. The firmware package is public EP17 / DSP198. Scanner identification, firmware download checks and flash readback checks run in the browser.
+The scanner-identification, reset and flash paths come from the public Simplewire updater delivered with Sites build 21. The current firmware package is EP39 / DSP220. Scanner identification, firmware download checks and flash readback checks run in the browser.
 
 ## Publish an approved release
 

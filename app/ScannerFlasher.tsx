@@ -612,8 +612,8 @@ export function ScannerFlasher({ advanced = false }: { advanced?: boolean }) {
         </header>
 
         <section className="internal-release-note" aria-label="About this update">
-          <strong>Discreet overload warnings by default</strong>
-          <p>Includes improved startup and scrolling names. Previously saved warning preferences are kept. Fuse Finder requires the hardware modification.</p>
+          <strong>Firmware version and Fuse Finder module status</strong>
+          <p>The firmware version appears beside the screen title. Fuse Finder mode displays a message if the hardware module is missing.</p>
         </section>
 
         <div className={`status-panel status-${status.stage}`} role="status" aria-live="polite">
